@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="default">
+    <title>게시글 작성 - 커뮤니티 게시판</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <h1>✏️ 새 게시글 작성</h1>
+            <p>새로운 정보를 공유해보세요</p>
+        </header>
+
+        <div class="write-form-container">
+            <form id="writeForm" class="write-form">
+                <div class="form-group">
+                    <label for="title">제목 *</label>
+                    <input type="text" id="title" name="title" required placeholder="게시글 제목을 입력하세요">
+                </div>
+
+                <div class="form-group">
+                    <label for="author">작성자 *</label>
+                    <input type="text" id="author" name="author" required placeholder="닉네임을 입력하세요">
+                </div>
+
+                <div class="form-group">
+                    <label for="content">내용 *</label>
+                    <textarea id="content" name="content" required placeholder="게시글 내용을 입력하세요" rows="8"></textarea>
+                </div>
+
+                <div class="form-group">
+                    <label for="image">이미지 첨부 (선택사항)</label>
+                    <input type="file" id="image" name="image" accept="image/*">
+                    <small>JPG, PNG, GIF 파일만 업로드 가능합니다. (최대 5MB)</small>
+                </div>
+
+                <div class="form-actions">
+                    <button type="button" class="btn btn-secondary" onclick="location.href='index.html'">
+                        ↩️ 목록으로
+                    </button>
+                    <button type="submit" class="btn btn-primary">
+                        📝 게시글 등록
+                    </button>
+                </div>
+            </form>
+        </div>
+
+        <div id="previewImage" class="image-preview" style="display: none;">
+            <h3>이미지 미리보기</h3>
+            <img id="previewImg" src="" alt="미리보기">
+        </div>
+    </div>
+
+    <script src="write.js"></script>
+</body>
+</html> 

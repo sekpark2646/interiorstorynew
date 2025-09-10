@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="default">
+    <title>게시글 보기 - 커뮤니티 게시판</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <h1>📖 게시글 보기</h1>
+            <button class="btn btn-secondary" onclick="location.href='index.html'">
+                ↩️ 목록으로
+            </button>
+        </header>
+
+        <div class="post-detail" id="postDetail">
+            <!-- 게시글 내용이 여기에 로드됩니다 -->
+            <div class="loading">게시글을 불러오는 중...</div>
+        </div>
+
+        <div class="comments-section">
+            <h3>💬 댓글</h3>
+            
+            <div class="comment-form">
+                <div class="form-group">
+                    <label for="commentAuthor">닉네임 *</label>
+                    <input type="text" id="commentAuthor" placeholder="닉네임을 입력하세요" required>
+                </div>
+                <div class="form-group">
+                    <label for="commentContent">댓글 내용 *</label>
+                    <textarea id="commentContent" placeholder="댓글을 입력하세요" rows="3" required></textarea>
+                </div>
+                <button onclick="submitComment()" class="btn btn-primary">💬 댓글 작성</button>
+            </div>
+
+            <div class="comments-list" id="commentsList">
+                <!-- 댓글이 여기에 동적으로 로드됩니다 -->
+            </div>
+        </div>
+    </div>
+
+    <script src="view.js"></script>
+</body>
+</html> 
